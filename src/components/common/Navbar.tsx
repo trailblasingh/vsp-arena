@@ -29,6 +29,19 @@ export default function Navbar() {
           </div>
         </div>
 
+        {/* Creator Link (Middle of Navbar) */}
+        <a
+          href="https://www.linkedin.com/in/vikashsingh08/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hidden md:flex items-center gap-1.5 px-4 py-1.5 rounded-xl border border-[#1e2229] hover:border-[#FFD700]/30 hover:bg-[#181a20] text-xs font-mono transition-all duration-300 group cursor-pointer"
+        >
+          <span className="text-[#848e9c] group-hover:text-[#FFD700] transition-colors">Created by:</span>
+          <span className="text-white font-extrabold text-[11px] lg:text-xs tracking-wide transition-colors group-hover:text-[#FFD700]">
+            Vikash Singh- IIM B | CMRM | Quant
+          </span>
+        </a>
+
         {/* Badges/Controls */}
         <div className="flex items-center gap-2.5">
           {/* Active Badge Status Indicator */}
